@@ -1,0 +1,11 @@
+ipykernel
+joblib
+jupyter
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn
+torch
+tqdm
+transformers
