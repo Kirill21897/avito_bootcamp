@@ -1,0 +1,24 @@
+{
+  "version": "V17",
+  "bert_cache": "outputs/v17_dialog_classifier/dialog_bert_oof/6658d3fcd7ef27d2",
+  "bert_spec": {
+    "model": "cointegrated/rubert-tiny2",
+    "seed": 42,
+    "epochs": 3,
+    "lr": 3e-05,
+    "batch_size": 16,
+    "max_length": 512,
+    "dialogs": "5e597b041b16d90cef106d01414b52631cc1e317eb5cf5b28337cb09fd257770"
+  },
+  "bert_epoch": 3,
+  "chosen_features": "V16 + RuBERT диалога",
+  "thresholds": {
+    "Goods": -0.4,
+    "Transport": -0.0,
+    "Realty": -0.4,
+    "Services": -0.7
+  },
+  "train_nested_macro_f1": 0.8333933185596889,
+  "val_macro_f1": 0.836332404612319,
+  "test_changes_vs_v16": 44
+}

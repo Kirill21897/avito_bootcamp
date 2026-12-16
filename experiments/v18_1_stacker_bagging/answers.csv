@@ -1,0 +1,5 @@
+variant,file,prices,changes_vs_V18
+V18,outputs/v18_1_stacker_bagging/v18_reproduced.csv,1213,0
+V18.1 · 5 зёрен,outputs/v18_1_stacker_bagging/v18_1_bagging.csv,1199,22
+V18 · train + val,outputs/v18_1_stacker_bagging/v18_train_val.csv,1215,24
+V18.1 · train + val,outputs/v18_1_stacker_bagging/v18_1_bagging_train_val.csv,1202,27

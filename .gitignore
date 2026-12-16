@@ -228,3 +228,6 @@ __marimo__/
 /models/
 /outputs/
 /submissions/
+
+# Archives for moving artifacts between machines
+*.tar.gz

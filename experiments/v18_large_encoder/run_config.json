@@ -1,0 +1,33 @@
+{
+  "version": "V18",
+  "model": "ai-forever/ruBert-base",
+  "device": "cuda",
+  "bf16": true,
+  "candidate_params": {
+    "max_length": 128,
+    "batch_size": 16,
+    "lr": 2e-05,
+    "epochs": 3
+  },
+  "dialog_params": {
+    "max_length": 512,
+    "batch_size": 16,
+    "lr": 2e-05,
+    "epochs": 3
+  },
+  "warmup_share": 0.06,
+  "candidate_cache": "outputs\\v18_large_encoder\\ai-forever__ruBert-base\\candidates_oof\\c4120579aa7ed43c",
+  "dialog_cache": "outputs\\v18_large_encoder\\ai-forever__ruBert-base\\dialog_oof\\51909a52ee1a384f",
+  "candidate_epoch": 3,
+  "dialog_epoch": 2,
+  "chosen_features": "Замена tiny2",
+  "thresholds": {
+    "Goods": -0.0,
+    "Transport": 0.9,
+    "Realty": -0.8,
+    "Services": -1.4
+  },
+  "train_nested_macro_f1": 0.8581305761705104,
+  "val_macro_f1": 0.8691231826951389,
+  "test_changes_vs_v17": 88
+}
