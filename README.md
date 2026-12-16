@@ -137,11 +137,13 @@ outputs/v17_dialog_classifier/validation_predictions.csv
 outputs/v17_dialog_classifier/test_predictions.csv
 ```
 
-`pool_features.joblib` сохранён через pickle, поэтому версии pandas, NumPy и scikit-learn должны совпадать с исходной средой. Эти версии зафиксированы в `requirements.txt`. Прогоны выполнены на Python 3.14.6.
+`pool_features.joblib` сохранён через pickle, поэтому версии pandas, NumPy и scikit-learn должны совпадать с исходной средой. Эти версии зафиксированы в `requirements.txt`. Ноутбуки 01–09 и 11 выполнены на macOS с Apple M4 Pro и Python 3.14.6, ноутбук 10 — на Windows с NVIDIA RTX 3060 и Python 3.12.12.
 
 Модель задаётся переменной `MODEL_NAME` в первой ячейке ноутбука 10. Результаты каждой модели сохраняются в отдельный каталог.
 
 ## Структура репозитория
+
+Ноутбуки 01–06 хранятся без выводов ячеек, 07–11 — с выводами выполненного прогона.
 
 ```text
 notebooks/        код экспериментов, выводы ячеек и итоги
