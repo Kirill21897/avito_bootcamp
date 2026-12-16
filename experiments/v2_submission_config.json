@@ -1,0 +1,16 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "candidate_generator": "v2",
+    "thresholds": {
+        "Goods": 0.3,
+        "Transport": 0.3,
+        "Realty": 0.2,
+        "Services": 0.25
+    },
+    "validation_macro_f1": 0.8066470583498447,
+    "threshold_crossfit_macro_f1": 0.803368,
+    "train_candidate_recall": 0.9601417183348095,
+    "val_candidate_recall": 0.9564873417721519,
+    "train_rows": 19861,
+    "random_state": 42
+}
